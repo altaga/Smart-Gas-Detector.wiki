@@ -1,6 +1,6 @@
 Welcome to the Smart-Gas-Detector wiki!
 
-![SGD](https://i.ibb.co/3Yjs6Qz/IMG-1415.jpg)
+![SGD](https://media.giphy.com/media/9VeuJ8sII8rYD7XViE/giphy.gif)
 
 # Table of contents
 * [NXP](#nxp)
